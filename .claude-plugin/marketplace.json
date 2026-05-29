@@ -1,0 +1,17 @@
+{
+  "name": "slow-marketplace",
+  "owner": {
+    "name": "claude-slow"
+  },
+  "description": "A marketplace containing the slow skill: guide mode for Claude — StackOverflow-style explanations with diagrams first, code on request, no file edits.",
+  "plugins": [
+    {
+      "name": "slow",
+      "source": "./plugins/slow",
+      "description": "Switch Claude into guide mode. Answers lead with one sentence and a Mermaid diagram. Code is offered, never imposed. Claude does not touch files. Every response closes with one follow-up question.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "tags": ["guide", "learning", "slow", "diagrams", "explain"]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "slow",
+  "description": "Switch Claude into guide mode — explains before it acts, draws diagrams before code, never edits files, and closes every response with one question to check understanding.",
+  "version": "0.1.0"
+}
